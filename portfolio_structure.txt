@@ -1,0 +1,8 @@
+📁 zimra-revenue-automation/
+├── README.md              # Explains the problem, your solution, and the ZIMRA responsibility it satisfies
+├── data/
+│   └── database.sqlite    # Clean database file with dummy corporate data
+├── scripts/
+│   └── reconciler.py      # Production-grade Python scripts
+└── notebooks/
+    └── analysis.ipynb     # Interactive walkthrough with Seaborn visualizations
